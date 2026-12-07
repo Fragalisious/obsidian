@@ -4,17 +4,24 @@
     "type": "split",
     "children": [
       {
-        "id": "04f56cf4545dd364",
+        "id": "a4743ef9ae50b244",
         "type": "tabs",
         "children": [
           {
-            "id": "1a3158ff1e2b6294",
+            "id": "0ba489cbb69a280b",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
-              "icon": "lucide-file",
-              "title": "New tab"
+              "type": "canvas",
+              "state": {
+                "file": "personal-dashboard/Untitled.canvas",
+                "viewState": {
+                  "x": 1155,
+                  "y": 725,
+                  "zoom": -1.1846583763467373
+                }
+              },
+              "icon": "lucide-layout-dashboard",
+              "title": "Untitled"
             }
           }
         ]
@@ -76,7 +83,7 @@
       }
     ],
     "direction": "horizontal",
-    "width": 405.5
+    "width": 213.453125
   },
   "right": {
     "id": "244b91c3fdb3e06b",
@@ -162,13 +169,23 @@
               "icon": "lucide-list",
               "title": "Outline of mlyn"
             }
+          },
+          {
+            "id": "d742f976d1d94bf4",
+            "type": "leaf",
+            "state": {
+              "type": "git-view",
+              "state": {},
+              "icon": "git-pull-request",
+              "title": "Source Control"
+            }
           }
-        ]
+        ],
+        "currentTab": 5
       }
     ],
     "direction": "horizontal",
-    "width": 200,
-    "collapsed": true
+    "width": 200
   },
   "left-ribbon": {
     "hiddenItems": {
@@ -182,29 +199,54 @@
       "obsidian-git:Open Git source control": false
     }
   },
-  "active": "1a3158ff1e2b6294",
+  "active": "0ba489cbb69a280b",
   "lastOpenFiles": [
+    "personal-dashboard/The most basic decription i can think of on the spot..md",
+    "personal-dashboard/Pasted image 20261108193130.png",
+    "Diary/2025-12-07.md",
+    "Diary/2026-06-22.md",
+    "TUKE/SP.md",
     "TUKE/IOT.md",
     "README.md",
-    "TUKE",
-    "Diary/2026-06-22.md",
-    "Diary/2025-12-07.md",
-    "personal-dashboard/Pasted image 20261108193130.png",
-    "personal-dashboard/The most basic decription i can think of on the spot..md",
+    "Untitled.canvas",
+    "IT/Programming/Machine learning/Supervised learning.md",
+    "IT/Programming/Machine learning/Search without information.md",
+    "IT/Programming/Machine learning/Search with information.md",
+    "IT/Programming/Machine learning/Model tuning and validation.md",
+    "IT/School/3rd year/ISI/4. Vyhľadávanie s informáciou.md",
+    "IT/School/3rd year/ISI/3. Vyhľadávanie bez informácie.md",
+    "IT/School/3rd year/ISI/2. Učenie bez učiteľa.md",
+    "IT/School/3rd year/ISI/1. Učenie s učiteľom.md",
+    "IT/School/3rd year/ISI/_ ISI - Inteligentné systémy v informatike.md",
+    "file:/home/hubert/Documents/TUKE/semestralna praca/textfiles/Priprava_na_stretnutie_KB2.md",
+    "IT/TODO.md",
+    "IT/School/3rd year/UX/_UX - Používateľské rozhrania a používateľský zážitok.md",
+    "IT/School/3rd year/MSP/_ MSP - Manažment softvérových projektov.md",
+    "IT/School/3rd year/ISI/Problemy s ohranicenim.md",
+    "IT/School/3rd year/BProj1/_ BProj 1 - Bakalársky projekt 1.md",
+    "IT/School/3rd year/UX",
+    "IT/School/3rd year/MSP",
+    "IT/School/3rd year/ISI",
+    "IT/School/3rd year/BProj1",
+    "IT/School/3rd year",
+    "IT/School",
+    "IT/Programming/Webdev/REST APIs.md",
+    "IT/Programming/Webdev",
+    "IT/Programming/Languages/Python/_ Python.md",
+    "IT/Programming/Languages/Python/Python - Variables.md",
+    "IT/Programming/Languages/Python/Python - Data types.md",
+    "IT/Programming/Languages/JavaScript/_ JavaScript.md",
+    "IT/Programming/Languages/Python",
+    "IT/Programming/Languages/JavaScript",
+    "IT/Programming/Machine learning",
     "personal-dashboard/Untitled.canvas",
     "Rozvrh.canvas",
-    "personal-dashboard",
-    "Diary/Untitled.md",
-    "Untitled 1",
     "Untitled/Pasted image 20260318215740.png",
     "Untitled/mlyn.canvas",
-    "Diary",
     "Untitled/Pasted image 20260324222413.png",
     "Untitled/Pasted image 20260324222355.png",
     "Untitled/Pasted image 20260324222344.png",
     "Untitled/Pasted image 20260324222320.png",
-    "Untitled/Pasted image 20260324222306.png",
-    "Untitled.base",
-    "Welcome.md"
+    "Untitled/Pasted image 20260324222306.png"
   ]
 }
